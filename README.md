@@ -14,3 +14,7 @@ or removed.
 - `PLUGIN_VERSION`: the Venture & Co. version this copy of the API belongs to.
 
 This repository is a mirror. The API is written in the plugin's repository and copied here at each release.
+
+## License
+
+The API jar, sources and documentation are [MIT](LICENSE). The Venture & Co. plugin is not.
